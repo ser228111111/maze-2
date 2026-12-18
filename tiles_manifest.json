@@ -1,0 +1,406 @@
+{
+  "source_file": "tileset.jpg",
+  "tile_size": {
+    "width": 256,
+    "height": 256
+  },
+  "socket_rules": {
+    "GROUND": "GROUND",
+    "ROAD": "ROAD",
+    "BRIDGE_HIGH": "BRIDGE_HIGH"
+  },
+  "tiles": [
+    {
+      "id": 0,
+      "name": "straight",
+      "file": "00_straight.png",
+      "grid_pos": {
+        "row": 0,
+        "col": 0
+      },
+      "type": "road",
+      "feature": null,
+      "sockets": {
+        "top": "ROAD",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 1,
+      "name": "corner",
+      "file": "01_corner.png",
+      "grid_pos": {
+        "row": 0,
+        "col": 1
+      },
+      "type": "road",
+      "feature": null,
+      "sockets": {
+        "top": "ROAD",
+        "right": "GROUND",
+        "bottom": "GROUND",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "left"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 2,
+      "name": "t_junction",
+      "file": "02_t_junction.png",
+      "grid_pos": {
+        "row": 0,
+        "col": 2
+      },
+      "type": "road",
+      "feature": null,
+      "sockets": {
+        "top": "ROAD",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom",
+          "left"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 3,
+      "name": "crossroads",
+      "file": "03_crossroads.png",
+      "grid_pos": {
+        "row": 0,
+        "col": 3
+      },
+      "type": "road",
+      "feature": null,
+      "sockets": {
+        "top": "ROAD",
+        "right": "ROAD",
+        "bottom": "ROAD",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "right",
+          "bottom",
+          "left"
+        ]
+      ],
+      "rotatable": false
+    },
+    {
+      "id": 4,
+      "name": "short_bridge",
+      "file": "04_short_bridge.png",
+      "grid_pos": {
+        "row": 1,
+        "col": 0
+      },
+      "type": "bridge_overpass",
+      "feature": "overpass",
+      "sockets": {
+        "top": "ROAD",
+        "right": "ROAD",
+        "bottom": "ROAD",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 5,
+      "name": "long_bridge_mid_road",
+      "file": "05_long_bridge_mid_road.png",
+      "grid_pos": {
+        "row": 1,
+        "col": 1
+      },
+      "type": "bridge_middle",
+      "feature": "underpass_road",
+      "sockets": {
+        "top": "BRIDGE_HIGH",
+        "right": "ROAD",
+        "bottom": "BRIDGE_HIGH",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 6,
+      "name": "long_bridge_mid_empty",
+      "file": "06_long_bridge_mid_empty.png",
+      "grid_pos": {
+        "row": 1,
+        "col": 2
+      },
+      "type": "bridge_middle",
+      "feature": null,
+      "sockets": {
+        "top": "BRIDGE_HIGH",
+        "right": "GROUND",
+        "bottom": "BRIDGE_HIGH",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 7,
+      "name": "long_bridge_ramp",
+      "file": "07_long_bridge_ramp.png",
+      "grid_pos": {
+        "row": 1,
+        "col": 3
+      },
+      "type": "bridge_ramp",
+      "feature": "underpass_road",
+      "sockets": {
+        "top": "BRIDGE_HIGH",
+        "right": "ROAD",
+        "bottom": "ROAD",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 8,
+      "name": "start",
+      "file": "08_start.png",
+      "grid_pos": {
+        "row": 2,
+        "col": 0
+      },
+      "type": "endpoint",
+      "feature": "start",
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 9,
+      "name": "finish",
+      "file": "09_finish.png",
+      "grid_pos": {
+        "row": 2,
+        "col": 1
+      },
+      "type": "endpoint",
+      "feature": "finish",
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 10,
+      "name": "dead_end",
+      "file": "10_dead_end.png",
+      "grid_pos": {
+        "row": 2,
+        "col": 2
+      },
+      "type": "endpoint",
+      "feature": "dead_end",
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 11,
+      "name": "key",
+      "file": "11_key.png",
+      "grid_pos": {
+        "row": 2,
+        "col": 3
+      },
+      "type": "endpoint",
+      "feature": "key",
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 12,
+      "name": "portal",
+      "file": "12_portal.png",
+      "grid_pos": {
+        "row": 3,
+        "col": 0
+      },
+      "type": "endpoint",
+      "feature": "portal",
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "bottom"
+        ]
+      ],
+      "rotatable": true
+    },
+    {
+      "id": 13,
+      "name": "lock_gate",
+      "file": "13_lock_gate.png",
+      "grid_pos": {
+        "row": 3,
+        "col": 1
+      },
+      "type": "obstacle",
+      "feature": "lock",
+      "sockets": {
+        "top": "ROAD",
+        "right": "GROUND",
+        "bottom": "ROAD",
+        "left": "GROUND"
+      },
+      "connections": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "rotatable": true,
+      "requires": "key"
+    },
+    {
+      "id": 14,
+      "name": "empty_field_a",
+      "file": "14_empty_field_a.png",
+      "grid_pos": {
+        "row": 3,
+        "col": 2
+      },
+      "type": "filler",
+      "feature": null,
+      "sockets": {
+        "top": "GROUND",
+        "right": "GROUND",
+        "bottom": "GROUND",
+        "left": "GROUND"
+      },
+      "connections": [],
+      "rotatable": true
+    },
+  {
+      "id": 15,
+      "name": "double_corner",
+      "file": "15_double_corner.png",
+      "grid_pos": {
+        "row": 4,
+        "col": 0
+      },
+      "type": "road",
+      "feature": null,
+      "sockets": {
+        "top": "ROAD",
+        "right": "ROAD",
+        "bottom": "ROAD",
+        "left": "ROAD"
+      },
+      "connections": [
+        [
+          "top",
+          "left"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "rotatable": true
+    }
